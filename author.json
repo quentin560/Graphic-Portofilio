@@ -1,0 +1,44 @@
+{
+  "bio": {
+    "eyebrow": "WHO IS QUENTIN MCLEAN?",
+    "headline": "Graphic Designer & Visual Storyteller",
+    "summary": "<p><strong>Quentin McLean</strong> (ID: <code>20232122</code>) is a graphic designer dedicated to crafting purposeful visual identities, digital compositions, and motion-inspired layouts grounded in color theory and design principles.</p>"
+  },
+  "cards": [
+    {
+      "id": "card_1",
+      "span": 8,
+      "theme": "default",
+      "eyebrow": "01 // CORE PRACTICE",
+      "tag": "VISUAL DESIGN",
+      "title": "Author's Remarks ",
+      "description": "<blockquote><h1><span style=\"color: rgba(244, 242, 250, 0.82); font-family: &quot;Plus Jakarta Sans&quot;, sans-serif; font-weight: 300; font-size: 1.05rem;\">Welcome to Chromalux™! My name is Quentin McLean, and I am a fourth-year Computer Science Education student at The Mico University College. I have a strong interest in technology, creativity, digital media, and the role that visual communication plays in expressing ideas.</span></h1><p>As a developing Computer Science educator and creative designer, I enjoy exploring how technology can be used to produce meaningful and visually appealing content. My interest in graphic design has allowed me to experiment with different design principles, including colour theory, typography, visual hierarchy, balance, contrast, alignment, and image manipulation.</p><p>Throughout my learning journey, I have gained experience creating different graphic design projects, including digital illustrations, photo compositions, movie posters, and other visual presentations. Each project has provided an opportunity to strengthen my creativity, improve my technical abilities, and develop a better understanding of how design elements work together to communicate a message.</p><h2>About Chromalux™</h2><p>Chromalux™ is a reflection of my creativity, imagination, and continuous development as a graphic designer. The name represents the combination of colour, light, and creative expression, highlighting the importance of visual elements in bringing ideas to life.</p><p>This portfolio was developed to showcase my graphic design projects, practical activities, creative experiments, and the skills I have acquired throughout my studies. It also serves as a digital space where I can document my progress, present my work, and reflect on my development.</p><h2>My Vision</h2><p>My vision is to continue developing my skills in graphic design and technology while exploring innovative ways to communicate through digital media. I aspire to combine my knowledge of Computer Science with creativity to produce designs that are engaging, meaningful, and effective.</p><h2>My Philosophy</h2><p>I believe that creativity has no limits and that every design tells a story. Every project is an opportunity to learn something new, challenge my imagination, and turn simple ideas into something extraordinary.</p><p><strong>Chromalux™ – Where Creativity Meets Technology.</strong></p></blockquote>",
+      "badges": [
+        "Graphic Design",
+        "Color Systems",
+        "Digital Compositing"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "card_2",
+      "span": 4,
+      "theme": "emerald",
+      "eyebrow": "02 // PROFILE",
+      "tag": "CREDENTIALS",
+      "title": "Candidate Snapshot",
+      "description": "<p>Key academic and portfolio details for <em>Quentin McLean</em>.</p>",
+      "badges": [],
+      "metrics": [
+        {
+          "value": "20232122",
+          "label": "Student ID"
+        },
+        {
+          "value": "2026",
+          "label": "Portfolio Year"
+        }
+      ]
+    }
+  ]
+}
