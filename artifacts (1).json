@@ -1,0 +1,91 @@
+[
+  {
+    "id": "1",
+    "title": "Basket of Fruits ",
+    "tools": "\n",
+    "skills": "\n",
+    "image": "https://github.com/quentin560/Graphic-Portofilio/blob/main/Basket%20of%20Fruits.jpg?raw=true",
+    "message": "<p>The Basket of Fruits Composition is a digital artwork created in Photopea that demonstrates the use of selection tools, layering, arrangement, colour, and visual balance. By combining images of different fruits with a basket and background elements, the composition creates an attractive and realistic arrangement. The artwork explores how individual visual elements can be brought together to form a unified design while developing skills in image manipulation, object placement, and composition.</p>",
+    "fileUrl": ""
+  },
+  {
+    "id": "2",
+    "title": "Houses Using Lines ",
+    "tools": "G.I.M.P — Brush Tool, Paint Bucket Tool",
+    "skills": "Vector paths, Line weight hierarchy, Color Picking",
+    "image": "https://github.com/quentin560/Graphic-Portofilio/blob/main/HOUSE.png?raw=true",
+    "message": "<p>This house design uses lines and shapes to create a simple yet recognizable architectural structure. Straight and diagonal lines define the roof, walls, doors, and windows, while geometric shapes such as squares, rectangles, and triangles form the main features of the house. Together, these elements demonstrate how basic principles of graphic design can be combined to create a balanced and visually appealing composition.</p>",
+    "fileUrl": "",
+    "interactiveUrl": ""
+  },
+  {
+    "id": "3",
+    "title": "Girl And The House ",
+    "tools": "GIMP / Illustrator / Photoshop",
+    "skills": "Layer Composition, Color Balance",
+    "image": "https://raw.githubusercontent.com/quentin560/Graphic-Portofilio/2e7ff7a7e22e2d7825c893cab4916d849987fdae/Girl%20and%20the%20House.jpg",
+    "message": "<p>The Girl and the House Composition is a digital artwork created in Photopea that demonstrates the use of selection tools, image manipulation, layering, and composition. By combining an image of a girl with a house and other background elements, the design creates a unified visual scene. The artwork explores scale, positioning, and visual balance while demonstrating how separate images can be blended creatively to produce an engaging and meaningful composition.</p>",
+    "fileUrl": "",
+    "interactiveUrl": ""
+  },
+  {
+    "id": "4",
+    "title": "Sci Fi Movie Poster ",
+    "tools": "\n",
+    "skills": "\n",
+    "image": "https://raw.githubusercontent.com/quentin560/Graphic-Portofilio/19e73eedf6da1bf1f3a9560e6a08cc7bdd3fbd79/Quentin's%20Movie%20Poster.jpg",
+    "message": "<p>This movie poster, titled <strong>ORBIT</strong>, portrays an exciting space exploration adventure. It features astronauts, a large ringed planet, distant galaxies, and a rocky alien landscape. The bold typography and vibrant colours capture the audience's attention, while the tagline, <em>“We were chosen… to explore the unknown,”</em> creates a sense of mystery, adventure, and discovery.</p>",
+    "fileUrl": "",
+    "interactiveUrl": ""
+  },
+  {
+    "id": "5",
+    "title": "Space Exploration",
+    "tools": "GIMP / Illustrator / Photoshop",
+    "skills": "\n",
+    "image": "https://raw.githubusercontent.com/quentin560/Graphic-Portofilio/33ec61d7546ac968bea78d47d806d4d948ac7eb3/Quentin%20Updated%20Space%20expolosion.jpg",
+    "message": "<div><p>This graphic design represents the beauty and mystery of outer space. It features an astronaut exploring the universe, surrounded by planets, asteroids, and a rocket travelling through space. The dark purple galaxy background creates a sense of depth and highlights the different space elements. Overall, the design captures the excitement of space exploration, discovery, and adventure.</p></div>",
+    "fileUrl": "",
+    "interactiveUrl": ""
+  },
+  {
+    "id": "6",
+    "title": "Pencil Drawing ",
+    "tools": "GIMP / Illustrator / Photoshop",
+    "skills": "\n",
+    "image": "https://raw.githubusercontent.com/quentin560/Graphic-Portofilio/b71033ada392d99c73ff7d7ca2954e7000a77f9a/Pencil.png",
+    "message": "<div><p>This image features a pencil sketch effect applied to a portrait of a woman. The design uses black-and-white tones, fine lines, and shading to create the appearance of a hand-drawn pencil illustration. It highlights facial details, hair texture, and clothing while demonstrating the use of artistic filters and image manipulation.</p></div>",
+    "fileUrl": "",
+    "interactiveUrl": ""
+  },
+  {
+    "id": "7",
+    "title": "Business Card ",
+    "tools": "\n",
+    "skills": "\n",
+    "image": "https://raw.githubusercontent.com/quentin560/Graphic-Portofilio/703f75ffd42e1857568dbfd85dcadc547109966d/Business%20Cards%20Artifacts.png",
+    "message": "<p>This business card was designed in Photopea to demonstrate the use of graphic design principles in creating a professional and visually appealing identity. The design incorporates typography, colour schemes, shapes, alignment, and spacing to present essential contact information in a clear and organized manner. It highlights the importance of visual hierarchy, consistency, and balance in developing a business card that communicates professionalism and leaves a lasting impression.</p>",
+    "fileUrl": "",
+    "interactiveUrl": ""
+  },
+  {
+    "id": "8",
+    "title": "Interactive  PowerPoint Presentation",
+    "tools": "Microsoft PowerPoint",
+    "skills": "Slide Architecture, Visual Hierarchy",
+    "image": "Interactive PowerPoint .pptx",
+    "message": "This house design uses lines and shapes to create a simple yet recognizable architectural structure. Straight and diagonal lines define the roof, walls, doors, and windows, while geometric shapes such as squares, rectangles, and triangles form the main features of the house. Together, these elements demonstrate how basic principles of graphic design can be combined to create a balanced and visually appealing composition.",
+    "fileUrl": "Interactive PowerPoint .pptx",
+    "interactiveUrl": "Interactive PowerPoint .pptx"
+  },
+  {
+    "id": "9",
+    "title": "Delight Cafe- Poster ",
+    "tools": "GIMP / Illustrator / Photoshop",
+    "skills": "Layer Composition, Color Balance",
+    "image": "https://github.com/quentin560/Graphic-Portofilio/blob/main/Delight%20Cafe%20Poster%20Design.jpeg?raw=true",
+    "message": "<p>This artifact showcases the creation of a visual branding and promotional package for Tropical Delight Café. It incorporates a logo, food and drinks menus, promotional posters, animated posters, and discount advertisements to establish a consistent and appealing brand identity. The project demonstrates how colour theory, typography, visual hierarchy, composition, and creative imagery can be used to promote the café’s products, attract customers, and communicate its tropical theme in an engaging and professional manner.</p>",
+    "fileUrl": "",
+    "interactiveUrl": ""
+  }
+]
